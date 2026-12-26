@@ -2,44 +2,33 @@
   "id": "barro-endogenous-growth",
   "type": "academic",
   "title": {
-    "fr": "Le modèle de croissance endogène de Barro",
+    "fr": "Modèle de croissance endogène de Barro",
     "en": "Barro's endogenous growth model"
   },
   "summary": {
-    "fr": "Le modèle de Barro (1990) et le test de la relation en cloche entre taille de l'État et croissance.",
+    "fr": "Dans les pays à haut revenu, la croissance est maximale lorsque les dépenses publiques avoisinent 16,4 % du PIB ; la relation en cloche n'apparaît pas dans les pays en développement.",
     "en": "Barro's 1990 model and a test of the hump-shaped link between government size and growth."
   },
   "description": {
     "fr": [
-      "Existe-t-il une taille de l'État qui maximise la croissance ? Le travail résout le modèle de Barro (1990), où les dépenses publiques sont productives, puis teste la relation en cloche sur une coupe transversale de pays tirée des indicateurs de la Banque mondiale, avec la croissance moyenne de 2012 à 2019.",
-      "La cloche apparaît dans les pays à haut revenu, avec un terme quadratique négatif significatif au seuil de 10 % et un point de retournement vers 16,4 % du PIB. Elle ne se matérialise pas dans les autres pays, où la relation dominante est linéaire et négative."
+      "Ce travail présente et résout le modèle de Barro (1990), dans lequel les dépenses publiques, financées par un impôt proportionnel, accroissent la productivité du capital privé. Le modèle prédit une relation en cloche entre la taille de l'État et la croissance, donc une taille optimale. Cette prédiction est testée sur une coupe transversale de pays construite à partir des indicateurs de la Banque mondiale, avec la croissance moyenne de 2012 à 2019.",
+      "La relation en cloche apparaît dans les 58 pays à haut revenu : le terme quadratique est négatif et significatif au seuil de 10 %, et le point de retournement se situe à 16,4 % du PIB (intervalle à 95 % de 10,7 à 22,2). Dans les 92 pays en développement, la relation dominante est linéaire et négative."
     ],
     "en": [
       "Is there a government size that maximises growth? The work solves Barro's 1990 model, in which public spending is productive, then tests the hump-shaped relationship on a cross-section of countries built from World Bank indicators, using average growth over 2012 to 2019.",
       "The hump appears in high-income countries, with a negative quadratic term significant at the 10% level and a turning point near 16.4% of GDP. It does not appear in other countries, where the dominant relationship is linear and negative."
     ]
   },
-  "methods": [
-    "Endogenous growth model",
-    "Cross-section regression",
-    "Wald test"
-  ],
-  "tools": [
-    "R",
-    "LaTeX"
-  ],
+  "methods": ["Endogenous growth model", "Cross-section regression", "Wald test"],
+  "tools": ["R", "LaTeX"],
   "date": "2026",
-  "authors": [
-    "YOUMBI BILLONG Joël"
-  ],
+  "authors": ["YOUMBI BILLONG Joël"],
   "role": {
     "fr": "Version remaniée par l'auteur d'un travail académique collectif.",
     "en": "Revised by the author from a collective academic project."
   },
   "languages": {
-    "report": [
-      "fr"
-    ],
+    "report": ["fr"],
     "app": []
   },
   "links": {
